@@ -1,0 +1,25 @@
+{
+  "name": "cloud-mail",
+  "private": true,
+  "packageManager": "bun@1.4.5",
+  "workspaces": [
+    "mail-worker",
+    "mail-vue"
+  ],
+  "scripts": {
+    "flaregate": "npx -y --package=github:kanchingyg/flaregate#9b204ae9cd57 flaregate",
+    "check": "bun run --silent flaregate -- check",
+    "ship": "bun run --silent flaregate -- ship",
+    "verify": "bun run --silent flaregate -- verify",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "test:worker": "vitest run .worker."
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.10",
+    "@cloudflare/vitest-plugin": "^1.11.3",
+    "typescript": "7",
+    "vitest": "5",
+    "wrangler": "^4.173.1"
+  }
+}
