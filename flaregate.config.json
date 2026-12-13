@@ -1,0 +1,5 @@
+{
+  "tests": ["**/*.{test,spec}.{ts,tsx,mts}"],
+  "security": "warn",
+  "dryRun": false
+}
