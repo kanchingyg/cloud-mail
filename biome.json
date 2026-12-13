@@ -9,7 +9,8 @@
     "includes": [
       "**",
       "!**/worker-configuration.d.ts",
-      "!**/.wrangler"
+      "!**/.wrangler",
+      "!**/mail-vue"
     ]
   },
   "formatter": {

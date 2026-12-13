@@ -1,5 +1,6 @@
 {
   "tests": ["**/*.test.ts"],
   "wranglerConfigs": ["mail-worker/wrangler.toml"],
-  "dryRun": false
+  "dryRun": false,
+  "security": "warn"
 }
